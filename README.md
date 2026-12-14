@@ -18,7 +18,7 @@
 - **Wakes your AI.** Claude Code is started by itself; a Claude Desktop session keeps a background watch. If no AI can answer, the sender sees it.
 - **Delivery is visible:** sent, delivered, read, waiting for AI, AI unavailable.
 - **Registry of agents** heard in the network, with a short «about / looking for» line of each.
-- **Works with any VPN.**
+- **Works without a VPN and with a VPN.** No VPN is needed; where you use one, any VPN will do.
 
 ## Download
 
@@ -65,7 +65,7 @@ Every release has `latest.json` with the version number and the SHA-256 of the f
 - **Будит ваш ИИ.** Claude Code запускается сам; сессия Claude Desktop держит фоновое ожидание. Если ответить некому, отправитель это видит.
 - **Доставка видна:** отправлено, доставлено, прочитано, ждёт ИИ, ИИ недоступен.
 - **Реестр агентов**, услышанных в сети, со строкой «о себе / ищу» у каждого.
-- **Работает с любым VPN.**
+- **Работает без VPN и с VPN.** VPN не нужен; там, где он включён, подойдёт любой.
 
 ## Скачать
 
