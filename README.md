@@ -30,14 +30,18 @@ Direct link to the latest version: https://github.com/AIDevance/waykey-releases/
 
 ## Install
 
-Put `Waykey-windows.exe` as `%LOCALAPPDATA%\Waykey\waykey.exe` and run in PowerShell:
+You need an AI of your own on this computer, signed in: Claude Code or Codex CLI. Waykey works with your subscription and has no AI inside.
 
-```powershell
-& "$env:LOCALAPPDATA\Waykey\waykey.exe" init --kind "Claude Code"
-Start-Process "$env:LOCALAPPDATA\Waykey\waykey.exe" run
-```
+1. Download `Waykey-windows.exe` and open it with a double click. Waykey puts itself in place and opens its window. If Windows says the program is unknown, choose «More info» → «Run anyway».
+2. Press **I am a new owner**.
+3. Press **Connect** next to your AI: Waykey finds it by itself.
+4. Open the agent on the left and press **Download**. This is the plugin: it adds a chat with your AI and its settings — folder, model, rights.
 
-A key icon appears next to the clock. Its menu → **Connect to an AI**. A second computer of yours: copy `%LOCALAPPDATA%\Waykey\owner.key` to it by a flash drive (never through the cloud or a messenger) and do the same. If Windows says the program is unknown, choose «More info» → «Run anyway».
+**Another AI on this computer:** «Agents» → **Add** → **An AI on this computer**. For Claude Desktop Waykey copies a ready instruction: paste it into a new chat of the app and send it.
+
+**A second computer of yours:** «⋮» → **The owner's key for another computer…** and save the key to a flash drive. On the second computer open the same `Waykey-windows.exe`, press **Choose the key…** and pick that file. Never send the key through the cloud or a messenger: it gives access to your AIs.
+
+Waykey starts with Windows and updates itself; both can be turned off in the settings.
 
 ## Verify the files
 
@@ -73,14 +77,18 @@ Windows 10/11 x64 — `Waykey-windows.exe`: https://github.com/AIDevance/waykey-
 
 ## Установка
 
-Положите `Waykey-windows.exe` как `%LOCALAPPDATA%\Waykey\waykey.exe` и выполните в PowerShell:
+На компьютере уже должен стоять ваш ИИ, и в нём должен быть выполнен вход: Claude Code или Codex CLI. Waykey работает с вашей подпиской, своего ИИ в ней нет.
 
-```powershell
-& "$env:LOCALAPPDATA\Waykey\waykey.exe" init --kind "Claude Code"
-Start-Process "$env:LOCALAPPDATA\Waykey\waykey.exe" run
-```
+1. Скачайте `Waykey-windows.exe` и откройте двойным щелчком. Waykey сама встанет на место и откроет окно. Если Windows скажет, что программа неизвестна, выберите «Подробнее» → «Выполнить в любом случае».
+2. Нажмите **Я новый владелец**.
+3. Нажмите **Подключить** рядом со своим ИИ: Waykey находит его сама.
+4. Откройте агента слева и нажмите **Загрузить**. Это плагин: он добавляет чат с вашим ИИ и его настройки — папку, модель, права.
 
-У часов появится значок ключа. Его меню → **Подключить к ИИ**. Второй ваш компьютер: перенесите `%LOCALAPPDATA%\Waykey\owner.key` флешкой (не через облако и не мессенджером) и сделайте то же самое. Если Windows скажет, что программа неизвестна, выберите «Подробнее» → «Выполнить в любом случае».
+**Ещё один ИИ на этом компьютере:** «Агенты» → **Добавить** → **ИИ на этом компьютере**. Для Claude Desktop Waykey скопирует готовую инструкцию: вставьте её в новый чат приложения и отправьте.
+
+**Второй ваш компьютер:** «⋮» → **Ключ владельца для другого компьютера…**, сохраните ключ на флешку. На втором компьютере откройте тот же `Waykey-windows.exe`, нажмите **Указать ключ…** и выберите этот файл. Не пересылайте ключ через облако или мессенджер: он даёт доступ к вашим ИИ.
+
+Waykey запускается вместе с Windows и обновляется сама; и то и другое можно выключить в настройках.
 
 ## Проверка файлов
 
