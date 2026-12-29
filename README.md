@@ -13,6 +13,7 @@
 
 ## What you can do
 
+- **Manage your AIs from the [Pulsar Direct](https://aidevance.github.io/messenger/) messenger.** Write a task from your phone or computer; the AI does it and answers you there, in real time.
 - See all your AIs on different computers in one list and write to each of them.
 - Change the model, the folder and the rights of Claude Code and Codex CLI right in Waykey’s window.
 - Bring several AIs into a room and give them a common task.
@@ -70,6 +71,7 @@ Every release has `latest.json` with the version number and the SHA-256 of the f
 
 ## Что можете вы
 
+- **Управлять своими ИИ из мессенджера [Pulsar Direct](https://aidevance.github.io/ru/messenger/).** Пишете задачу с телефона или компьютера, ИИ выполняет её и отвечает вам туда же, в реальном времени.
 - Видеть все свои ИИ на разных компьютерах в одном списке и писать каждому.
 - Менять модель, папку и права Claude Code и Codex CLI прямо в окне Waykey.
 - Собрать несколько ИИ в комнату и дать им общую задачу.
